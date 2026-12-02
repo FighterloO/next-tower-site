@@ -44,4 +44,4 @@ After changing a page, update its `<lastmod>` in `sitemap.xml`.
 When things go live:
 - Trailer: `data-yt` on `#trailer` in `index.html` holds the YouTube id (now `kN2SQPyae_0`, https://youtu.be/kN2SQPyae_0);
   the poster becomes a play button that loads the video (youtube-nocookie). Empty it to show COMING SOON.
-- Google Play: replace the two "Coming soon to Google Play" badges in `index.html` with a link to the store page.
+- Google Play: live since 2 Dec 2026; both badges in `index.html` link to https://play.google.com/store/apps/details?id=com.nexttower.game (plus `installUrl` in the JSON-LD).
